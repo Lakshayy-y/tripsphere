@@ -1,0 +1,3 @@
+# Copy to .dev.vars for local Pages Functions development.
+# Keep real secrets out of Git.
+APP_ORIGIN=http://localhost:8788

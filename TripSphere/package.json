@@ -1,0 +1,9 @@
+{
+  "name": "tripsphere",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "preview": "vite preview", "cf:dev": "npm run build && wrangler pages dev dist", "cf:deploy": "npm run build && wrangler pages deploy dist"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "react-router-dom": "latest", "lucide-react": "latest", "recharts": "latest", "react-hot-toast": "latest", "date-fns": "latest", "framer-motion": "latest", "leaflet": "latest", "react-leaflet": "latest"},
+  "devDependencies": {"wrangler": "latest"}
+}
